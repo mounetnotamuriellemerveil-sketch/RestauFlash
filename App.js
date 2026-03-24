@@ -214,10 +214,10 @@ function RestaurantScreen() {
 function ProfileScreen() {
   const [isEditing, setIsEditing] = useState(false);
   const [profile, setProfile] = useState({
-    name: 'Andrea YYISSIMBI',
-    email: 'Andrea.Y@cameroun.cm',
-    town: 'Yaounde',
-    favoriteDish: 'Oven'
+    name: 'Urielle Merveille Mounet',
+    email: 'mounetnotam.uriellemerveil@ictuniversity.edu.cm',
+    town: 'Yaoundé',
+    favoriteDish: 'Eru'
   });
 
   return (
